@@ -6,8 +6,11 @@ so a wallet, a payment client or a credit reader works with any conforming lende
 
 Identities are token ids of an ERC-721 identity registry, such as the Identity Registry of ERC-8004 (Trustless Agents).
 
-**Status: draft, submitted as [ethereum/ERCs#2104](https://github.com/ethereum/ERCs/pull/2104).** The text is in
-[`ERCS/erc-8460.md`](ERCS/erc-8460.md). The editors assigned it ERC-8460 on 2026-10-27. Discussion: [Ethereum
+**Status: Draft, on ethereum/ERCs master:
+[`ERCS/erc-8460.md`](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8460.md).** Merged on 2026-12-01
+([ethereum/ERCs#2104](https://github.com/ethereum/ERCs/pull/2104)), then updated by
+[#2275](https://github.com/ethereum/ERCs/pull/2275). The copy in [`ERCS/erc-8460.md`](ERCS/erc-8460.md) is master's at
+`f0c21dec`. The editors assigned it ERC-8460 on 2026-10-27. Discussion: [Ethereum
 Magicians](https://ethereum-magicians.org/t/erc-8460-agent-credit-lines/30023).
 
 ## Why
