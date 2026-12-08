@@ -10,7 +10,8 @@ Identities are token ids of an ERC-721 identity registry, such as the Identity R
 [`ERCS/erc-8460.md`](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8460.md).** Merged on 2026-12-01
 ([ethereum/ERCs#2104](https://github.com/ethereum/ERCs/pull/2104)), then updated by
 [#2275](https://github.com/ethereum/ERCs/pull/2275). The copy in [`ERCS/erc-8460.md`](ERCS/erc-8460.md) is master's at
-`f0c21dec`. The editors assigned it ERC-8460 on 2026-10-27. Discussion: [Ethereum
+`f0c21dec` with a proposed update, not yet in a pull request: the optional recovery extension and the "Line authority"
+item. The editors assigned it ERC-8460 on 2026-10-27. Discussion: [Ethereum
 Magicians](https://ethereum-magicians.org/t/erc-8460-agent-credit-lines/30023).
 
 ## Why
@@ -25,8 +26,11 @@ client integrates every lender separately. The calls are the same everywhere; th
 |---|---|
 | `ERCS/erc-8460.md` | The ERC text, in the ethereum/ERCs template |
 | `src/IAgentCreditLine.sol` | The interface |
-| `src/SimpleCreditLine.sol` | A minimal reference lender (not audited; not for real money) |
+| `src/IAgentCreditRecovery.sol` | The optional recovery extension's interface |
+| `src/SimpleCreditLine.sol` | A minimal reference lender (not for real money) |
+| `src/SimpleCreditLineRecovery.sol` | The reference lender with the recovery extension, reporting to an ERC-8461 registry |
 | `test/SimpleCreditLine.t.sol` | Foundry tests of the reference lender against the specification |
+| `test/SimpleCreditLineRecovery.t.sol` | Foundry tests of the recovery extension |
 | `scripts/lint-erc.sh` | Lints the ERC text with eipw the way the ethereum/ERCs CI does |
 | `eipw.toml` | The ethereum/ERCs repository's eipw configuration, copied as is |
 
